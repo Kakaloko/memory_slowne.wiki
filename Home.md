@@ -1,15 +1,14 @@
-Implementacja zasad gry
 Gra „Memory słowne” to prosta gra pamięciowa polegająca na zapamiętywaniu słów wyświetlanych na ekranie. Gracz ma do wyboru trzy tryby gry w których ma możliwość kontrolowania ilości czasu lub słów do zapamiętania. Po wybraniu trybu jego zadaniem jest zapamiętanie wyświetlonych słów, a następnie odtworzenia ich w pamięci i wypisania na ekran. 
 Celem gry jest sprawdzenie i rozwijanie zdolności pamięci krótkotrwałej.
 
-1.	Ekran startowy
+1.Ekran startowy
 Po uruchomieniu gry użytkownik ma do wyboru poziomy trudności:
 easy – w każdym trybie będą wyświetlane proste słowa z języka polskiego o długości pięciu liter
 normal - w każdym trybie będą wyświetlane nieco trudniejsze słowa z języka polskiego o długości ośmiu liter
 hard - w każdym trybie będą wyświetlane trudne słowa z języka polskiego o długości dziesięciu liter
 exit – oznacza wyjście z gry
 
-2.	Ekran wyboru trybu
+2.Ekran wyboru trybu
 Po wybraniu poziomu trudności użytkownik może następnie wybrać jeden z trzech trybów gry:
 -Tryb gry na czas:
 W tym trybie gry użytkownik wybiera ilość czasu jaka potrzebuje na zapamiętanie pięciu słów z wybranego wcześniej poziomu trudności. Czas należy podać w sekundach. Następnie po podaniu ilości czasu słowa te są wyświetlane a następnie po zakończeniu odliczania znikają. Zadaniem użytkownika jest wypisanie zapamiętanych słów oddzielonych spacjami i zatwierdzenie ostatecznej odpowiedzi naciśnięciem przycisk OK. Wyświetli się wtedy liczba błędów i punktów za poprawne odpowiedzi.
